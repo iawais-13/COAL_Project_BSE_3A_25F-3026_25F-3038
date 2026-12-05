@@ -13,3 +13,4 @@ jmp     start
 %include "tilemap.asm"
 %include "drawspr.asm"
 %include "framebuf.asm"
+%include "camera.asm"
