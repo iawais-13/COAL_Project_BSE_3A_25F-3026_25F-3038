@@ -12,3 +12,4 @@ jmp     start
 %include "video.asm"
 %include "tilemap.asm"
 %include "drawspr.asm"
+%include "framebuf.asm"
