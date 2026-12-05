@@ -15,3 +15,4 @@ jmp     start
 %include "framebuf.asm"
 %include "camera.asm"
 %include "keyboard.asm"
+%include "timer.asm"
