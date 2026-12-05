@@ -4,4 +4,6 @@ jmp     start
 %include "consts.asm"
 %include "vars.asm"
 %include "tables.asm"
+%include "palette.asm"
 %include "mainloop.asm"
+%include "video.asm"
