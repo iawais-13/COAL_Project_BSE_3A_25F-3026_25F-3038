@@ -5,5 +5,8 @@ jmp     start
 %include "vars.asm"
 %include "tables.asm"
 %include "palette.asm"
+%include "tiles.asm"
+%include "level.asm"
 %include "mainloop.asm"
 %include "video.asm"
+%include "tilemap.asm"
