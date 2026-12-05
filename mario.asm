@@ -14,3 +14,4 @@ jmp     start
 %include "drawspr.asm"
 %include "framebuf.asm"
 %include "camera.asm"
+%include "keyboard.asm"
