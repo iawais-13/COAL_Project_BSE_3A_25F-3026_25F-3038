@@ -22,3 +22,4 @@ jmp     start
 %include "blocks.asm"
 %include "hud.asm"
 %include "states.asm"
+%include "gameflow.asm"
