@@ -16,3 +16,4 @@ jmp     start
 %include "camera.asm"
 %include "keyboard.asm"
 %include "timer.asm"
+%include "physics.asm"
