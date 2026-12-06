@@ -17,3 +17,4 @@ jmp     start
 %include "keyboard.asm"
 %include "timer.asm"
 %include "physics.asm"
+%include "collide.asm"
