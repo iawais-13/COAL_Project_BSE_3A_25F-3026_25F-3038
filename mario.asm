@@ -18,3 +18,4 @@ jmp     start
 %include "timer.asm"
 %include "physics.asm"
 %include "collide.asm"
+%include "enemies.asm"
