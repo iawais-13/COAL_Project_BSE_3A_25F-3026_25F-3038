@@ -20,3 +20,4 @@ jmp     start
 %include "collide.asm"
 %include "enemies.asm"
 %include "blocks.asm"
+%include "hud.asm"
