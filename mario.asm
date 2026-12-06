@@ -21,3 +21,4 @@ jmp     start
 %include "enemies.asm"
 %include "blocks.asm"
 %include "hud.asm"
+%include "states.asm"
