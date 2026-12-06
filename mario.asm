@@ -19,3 +19,4 @@ jmp     start
 %include "physics.asm"
 %include "collide.asm"
 %include "enemies.asm"
+%include "blocks.asm"
